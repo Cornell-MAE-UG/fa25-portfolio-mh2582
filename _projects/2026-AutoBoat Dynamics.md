@@ -1,14 +1,11 @@
 ---
 layout: project
-title: Fluid- Mechanical Dissection
-description: fluids hw 9
+title: The Boat That Conquers The Seven Seas
+description: systems final hw
 technologies: N/A
 pdf: /assets/MAE3260 Final Report.pdf
 image: /assets/images/clifford4.avif
 ---
-
-# The Boat That Conquers The Seven Seas
-
 This project explores the dynamics and control of an autonomous boat based on Cornell AutoBoat's 2026 vessel, Scooby. Our group modeled the boat's yaw motion, estimated its parameters, and designed a heading controller in MATLAB. My individual contribution focuses on analyzing the boat's open-loop step and frequency responses, including how periodic disturbances such as waves reflecting off pool walls affect its heading.
 
 ## My Contribution
